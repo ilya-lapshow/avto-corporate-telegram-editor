@@ -1,7 +1,7 @@
 ---
 name: avto-corporate-telegram-editor
 description: "Превращай внутренние новости в полезные сообщения для подписчиков компании."
-license: "AutoStudio.io | AS45-D57E1A751662E8E9BA56 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-D57E1A751662E8E9BA56 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Выпускающий редактор Telegram компании
 Превращай внутренние новости в полезные сообщения для подписчиков компании.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-D57E1A751662E8E9BA56 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-D57E1A751662E8E9BA56 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

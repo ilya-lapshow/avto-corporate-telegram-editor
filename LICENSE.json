@@ -1,7 +1,7 @@
 {
   "id": "AS45-D57E1A751662E8E9BA56",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Выпускающий редактор Telegram компании",
   "agent": "avto-corporate-telegram-editor",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "f1065576b9fef8843c4731a0a9869aa0952727c97cdd5672948cd9268a63c7ed"
+  "licensee": "public",
+  "terms_sha256": "7d691564db39c3315d6a37c0d51cb634309e9004562b67007b5a7d759636a359",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
